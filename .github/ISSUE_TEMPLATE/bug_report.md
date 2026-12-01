@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a problem with the site
+about: Report a problem
 title: ""
 labels: bug
 ---
@@ -12,16 +12,16 @@ labels: bug
 ## Context
 
 <!-- Optional.
-Background around the problem that others might not know, like what led up to
-it, since when it happens or who is affected. -->
+Background that someone unfamiliar needs, like what led up to it, since when it
+happens or who is affected. -->
 
 ## Steps to reproduce
 
-<!-- Start with the URL where the problem happens. If that URL doesn't open the
-affected view directly, add the clicks needed to get there. -->
+<!-- Start where the problem shows, like a URL, a screen or a command. Add the
+steps needed to get there if that doesn't lead to it directly. -->
 
-1. Open URL: …
-2. Click on …
+1. …
+2. …
 
 **Expected:** …
 **Actual:** …
@@ -29,15 +29,13 @@ affected view directly, add the clicks needed to get there. -->
 ## Environment
 
 <!-- Optional.
-Fill in if the problem might only happen on certain devices or browsers, for
-example only on mobile or only in Safari. -->
-
-- Browser/device:
+Fill in if the problem might only happen in certain environments, for example
+only on mobile, only in Safari or only on staging. -->
 
 ## Screenshots
 
 <!-- Optional.
-Add screenshots if they help explain the problem. -->
+Add screenshots or logs if they help explain the problem. -->
 
 ## Links
 
